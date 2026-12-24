@@ -18,14 +18,19 @@
 <body class="sg-homepage sg-premium-home">
 <header class="nav lux-nav"><a class="brand brand-logo" href="#top"><img src="sgrentalbros-logo-transparent.webp" alt="SGRentalBros — Simplifying Rental, Maximising Peace of Mind"></a><button id="menuBtn" aria-label="Open navigation menu" aria-controls="navLinks" aria-expanded="false">☰</button><nav id="navLinks" aria-label="Main navigation"><a href="#top" aria-current="page">Home</a><a href="properties.html">Properties</a><a href="rental-encyclopedia.html">Rental Guides</a><a href="property-walkthroughs.html">Video Walkthroughs</a><a href="tenant-centre.html">For Tenants</a><a href="landlord-centre.html">For Landlords</a><a href="rental-tools.html">Property Tools</a><a href="services.html">Home Services</a><a href="about.html">About JC</a><a class="sg-nav-contact" href="https://wa.me/6590091649?text=Hi%20Wang%20JC%2C%20I%20found%20SGRentalBros%20and%20would%20like%20some%20advice." target="_blank" rel="noopener noreferrer">WhatsApp JC ↗</a></nav></header><main id="top"><!-- SG Rental Bros festive greeting, Singapore time -->
 <style>
-#sg-holiday{display:none;position:relative;overflow:hidden;background:radial-gradient(ellipse at center,#193f51,#0b213d 80%);color:#ffebbb;text-align:center;padding:12px 0;border-bottom:1px solid #c89e56;font:normal clamp(19px,2vw,27px)/1.23 Georgia,serif;letter-spacing:.1px}
+#top{scroll-margin-top:96px}
+#top #sg-holiday~.lux-hero h1 em{color:#a12438!important}
+#top #sg-holiday~.lux-hero .lux-eyebrow{color:#11634d!important}
+#top #sg-holiday~.lux-hero .sg-landlord-primary{background:#135843!important;color:white!important}
+#top #sg-holiday~.lux-hero:after{content:"";position:absolute;inset:0 0 auto;z-index:4;height:26px;pointer-events:none;background:radial-gradient(circle at 12px 6px,#fff8c4 2px,#dbaf47 3px,transparent 5px),radial-gradient(circle at 38px 11px,#ffe0d3 1px,#b61e36 3px,transparent 5px),radial-gradient(circle at 64px 6px,#dbfacc 1px,#227557 3px,transparent 5px),radial-gradient(ellipse 53px 18px at 38px -7px,transparent 91%,#70502a 96%,transparent 100%);background-size:76px 26px}
+#sg-holiday{display:block;position:relative;overflow:hidden;background:radial-gradient(ellipse at center,#193f51,#0b213d 80%);color:#ffebbb;text-align:center;padding:18px 0;border-bottom:2px solid #c89e56;font:normal clamp(19px,2vw,27px)/1.23 Georgia,serif;letter-spacing:.1px}
 #sg-holiday svg{position:absolute;inset:0 auto auto 0;height:100%;width:auto;max-width:none;pointer-events:none}
 #sg-holiday svg:last-child{left:auto;right:0;transform:scaleX(-1)}
 #sg-holiday i{color:white;font-weight:400}
 #sg-holiday .glow{animation:sg-glint 2.7s ease-in-out infinite alternate}
 @keyframes sg-glint{from{opacity:.45}to{opacity:1}}
 @media(prefers-reduced-motion:reduce){#sg-holiday .glow{animation:none}}
-@media(max-width:810px){#sg-holiday{padding:10px 0;font-size:18px}#sg-holiday i{display:block}#sg-holiday svg{left:-38px;width:calc(min(192px, 50% - 65px));height:auto}#sg-holiday svg:last-child{left:auto;right:-38px}}
+@media(max-width:810px){#sg-holiday{padding:13px 0;font-size:clamp(18px,5.3vw,24px)}#sg-holiday i{display:block}#sg-holiday svg{left:-38px;width:min(192px,calc(50% - 74px));height:auto}#sg-holiday svg:last-child{left:auto;right:-38px}}
 </style>
 <div id="sg-holiday">
 <svg viewBox="0 0 202 64" width="202" height="64" aria-hidden="true"><defs>
@@ -38,7 +43,7 @@
 <svg viewBox="0 0 202 64" width="202" height="64" aria-hidden="true"><use href="#sgTrimmings"/></svg></div>
 <script>
 (()=>{const banner=document.getElementById('sg-holiday'),now=Date.now();
-if(now>=Date.parse('2026-12-24T00:00:00+08:00')&&now<Date.parse('2027-01-08T00:00:00+08:00')){
+if(now<Date.parse('2027-01-08T00:00:00+08:00')){
 if(now>=Date.parse('2026-12-31T00:00:00+08:00')){banner.querySelector('span').textContent='';banner.querySelector('i').textContent='Happy New Year 2027'}
 banner.style.display='block'
 }else banner.remove()})();
